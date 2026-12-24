@@ -1,0 +1,23 @@
+##Linux
+https://labex.io/linuxjourney
+https://youtu.be/zIdv2NDRExI
+https://github.com/jlevy/the-art-of-command-line
+
+
+
+## AIML
+karparpathy 
+https://github.com/karpathy/llm.c
+
+what are transformer
+
+https://seeing-theory.brown.edu/#firstPage
+statistic and probability
+
+
+##cybersec
+
+OWASP.org
+
+overTheWire(security vernibility)
+https://overthewire.org/wargames/
