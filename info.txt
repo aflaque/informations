@@ -21,3 +21,21 @@ OWASP.org
 
 overTheWire(security vernibility)
 https://overthewire.org/wargames/
+
+
+## dbms
+
+Acid rule
+indexes
+Cap theorem
+normalization(3nf)
+joins
+
+phase 2
+query execution plan 
+connection pooling
+transaction and isolation
+denormalization
+partition vs sharding
+write ahead logging
+
